@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Sample Extension",
+  "description": "Chrome extension sample template for web data collection.",
+  "version": "0.1.0",
+  "action": {
+    "default_title": "Sample Extension",
+    "default_popup": "src/popup.html"
+  },
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*/*"
+  ]
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sample Extension</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <h1>데이터 수집</h1>
+      <p class="field-help">대상 페이지에서 실행해 주세요.</p>
+
+      <label class="field-label" for="pageIndexInput">페이지 번호</label>
+      <input id="pageIndexInput" type="number" min="1" step="1" value="1" />
+
+      <div class="btn-row">
+        <button id="startBtn" type="button">수집 시작</button>
+        <button id="stopBtn" type="button" disabled>중지</button>
+      </div>
+
+      <div class="stats" id="stats" hidden>
+        <span>성공: <strong id="statSuccess">0</strong></span>
+        <span>실패: <strong id="statFail">0</strong></span>
+        <span>전송: <strong id="statSent">0</strong></span>
+      </div>
+
+      <div id="progress" class="progress"></div>
+      <p id="status" class="status status--pending">대기 중</p>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
